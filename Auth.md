@@ -1,1 +1,0 @@
-Auth endpoint available methods
