@@ -40,5 +40,5 @@
 * **Sample Call:**
 
   ```bash
-    curl -XPOST -H "Content-type: application/json" -d '{"username": "user", "password: "password"}' 'v1/auth'
+    curl -XPOST -H "Content-type: application/json" -d '{"username": "user", "password": "password"}' 'v1/auth'
   ```
