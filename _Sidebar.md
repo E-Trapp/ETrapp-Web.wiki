@@ -1,4 +1,6 @@
+- Home
 - API Documentation
+
      - Auth
      - Categories
      - Events
