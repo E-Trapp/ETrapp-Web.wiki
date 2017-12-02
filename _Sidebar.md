@@ -4,5 +4,5 @@
      - Auth
      - Categories
      - Events
-         - EventMessages
+     - EventMessages
      - Users
