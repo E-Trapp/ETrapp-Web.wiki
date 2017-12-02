@@ -1,5 +1,5 @@
-- Home
-- API Documentation
+- [Home](/E-Trapp/ETrapp-Web/wiki/Home)     
+- [API Documentation](/E-Trapp/ETrapp-Web/wiki/API-Documentation)     
 
      - Auth
 
