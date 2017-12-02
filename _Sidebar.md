@@ -3,7 +3,7 @@
 
      - Auth
 
-         - Authenticate
+         - [Authenticate](/E-Trapp/ETrapp-Web/wiki/Authenticate)         
          - Deauthenticate
          - Show authentication info
      - Categories
